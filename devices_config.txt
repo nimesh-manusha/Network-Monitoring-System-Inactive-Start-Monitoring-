@@ -1,0 +1,29 @@
+# Sample Configuration File for Network Devices
+# You can use this as a reference for devices to add
+
+# Format:
+# name | ip_address | device_type | description
+
+# Public DNS Servers (for testing)
+Google DNS Primary | 8.8.8.8 | DNS Server | Google's primary DNS server
+Google DNS Secondary | 8.8.4.4 | DNS Server | Google's secondary DNS server
+Cloudflare DNS | 1.1.1.1 | DNS Server | Cloudflare's public DNS
+Cloudflare DNS Secondary | 1.0.0.1 | DNS Server | Cloudflare's secondary DNS
+
+# Example Home Network Devices
+# Home Router | 192.168.1.1 | Router | Main internet gateway
+# NAS Device | 192.168.1.100 | Server | Network attached storage
+# Smart TV | 192.168.1.150 | Device | Living room TV
+# IP Camera | 192.168.1.200 | Camera | Front door camera
+
+# Example Office Network Devices
+# Office Router | 192.168.0.1 | Router | Main office router
+# Web Server | 192.168.0.10 | Server | Company web server
+# Database Server | 192.168.0.11 | Server | MySQL database
+# Printer | 192.168.0.50 | Printer | Office network printer
+# Access Point | 192.168.0.100 | Access Point | WiFi access point
+
+# External Services (for testing)
+# Google | google.com | Web Server | Google search engine
+# GitHub | github.com | Web Server | GitHub hosting
+# Cloudflare | cloudflare.com | Web Server | Cloudflare CDN
